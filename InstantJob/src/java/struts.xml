@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.0//EN"
+"http://struts.apache.org/dtds/struts-2.0.dtd">
+
+<struts>
+    <package name="technosoftinformattics" namespace="/" extends="struts-default" >
+        <action name="loadhomepage">
+            <result>home.jsp</result>
+        </action>
+        <action name="loadcontactpage">
+            <result>contact.jsp</result>
+        </action>
+        <action name="loadaboutpage">
+            <result>about.jsp</result>
+        </action>
+        <action name="loadloginpage">
+            <result>signin.jsp</result>
+        </action>
+        <action name="loadnewuserpage">
+            <result>signup.jsp</result>
+        </action>
+        <action name="loadsettingpage">
+            <result>password.jsp</result>
+        </action>
+        <action name="loadcomplainpage">
+            <result>complain.jsp</result>
+        </action>
+        <action name="loadaccountpage">
+            <result>account.jsp</result>
+        </action>
+        <action name="loadauthpage">
+            <result>auth.jsp</result>
+        </action>
+        <action name="loadjobpage">
+            <result>addjobs.jsp</result>
+        </action>
+        <action name="loadauthsettingpage">
+            <result>authpassword.jsp</result>
+        </action>
+        <action name="loadauthaccountpage">
+            <result>authaccount.jsp</result>
+        </action>
+        <action name="loadviewjobs">
+            <result>viewjobs.jsp</result>
+        </action>
+        <action name="signup" class="struts.action.UserLogicalCodeAction">
+            <result name="input">signup.jsp</result>
+            <result name="success">signin.jsp</result>
+        </action>
+        <action name="signup" class="struts.action.UserLogicalCodeAction">
+            <result name="success">userdashboard.jsp</result>
+        </action>
+        <action name="signin" class="struts.action.UserLogicalCodeAction" method="login">
+            <result name="success">userdashboard.jsp</result>
+            <result name="error">signin.jsp</result>
+        </action>
+        <action name="password" class="struts.action.UserLogicalCodeAction" method="passchange">
+            <result name="success">signin.jsp</result>
+        </action>
+        <action name="complain" class="struts.action.ComplainLogicalCodeAction">
+            <result name="success">complain.jsp</result>
+        </action>
+        <action name="deleteaccount" class="struts.action.UserLogicalCodeAction" method="delete">
+            <result name="success">home.jsp</result>
+            <result name="error">account.jsp</result>
+        </action>
+        <action name="authin" class="struts.action.AuthLogicalCodeAction" method="signin">
+            <result name="success">authdashboard.jsp</result>
+            <result name="error">auth.jsp</result>
+        </action>
+        <action name="addjobs" class="struts.action.JobLogicalCodeAction">
+            <result name="success">addjobs.jsp</result>
+        </action>
+        <action name="authpassword" class="struts.action.AuthLogicalCodeAction" method="authpasschange">
+            <result name="success">authdashboard.jsp</result>
+        </action>
+        <action name="deleteauthaccount" class="struts.action.AuthLogicalCodeAction" method="authdelete">
+            <result name="success">home.jsp</result>
+            <result name="error">authaccount.jsp</result>
+        </action>
+    </package>
+</struts>

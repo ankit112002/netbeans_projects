@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping package="hib.beans">
+    <class name="Inventory" table="data2025"> 
+        <id name="pid" column="pid" />
+        <property name="pName" column="pName" />
+        <property name="price" column="price" />
+        <property name="category" column="category" />
+        <property name="qunatity" column="qunatity" />
+        
+  
+    </class>
+</hibernate-mapping> 
+

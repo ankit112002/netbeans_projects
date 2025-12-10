@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping package="hib.beans">
+    <class name="JobDetails" table="jobs2025"> 
+        <id name="Reg" column="Reg"></id>
+        <property name="cmName" column="cmName" />
+        <property name="jobtype" column="jobtype" />
+        <property name="address" column="address" />
+        <property name="salary" column="salary" />
+        <property name="duration" column="duration" />
+        <property name="contact" column="contact" />
+ 
+    </class>
+</hibernate-mapping> 
